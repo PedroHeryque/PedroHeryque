@@ -33,6 +33,9 @@ Sou estudante de Ciência da Computação e estou me especializando em desenvolv
 
 ## 📊 Estatísticas do GitHub
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=pedroheryque&theme=dracula&hide_border=true" alt="GitHub Streak" />
-</p>
+<div align="center">
+  <a href="https://github.com/PedroHeryque">
+    <img height="180em" src="https://github-readme-stats-fast.vercel.app/api?username=PedroHeryque&show_icons=true&theme=dracula&include_all_commits=true&v=1"/>
+    <img height="180em" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=PedroHeryque&layout=compact&langs_count=8&theme=dracula&v=1"/>
+  </a>
+</div>
