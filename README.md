@@ -34,5 +34,5 @@ Sou estudante de Ciência da Computação e estou me especializando em desenvolv
 ## 📊 Estatísticas do GitHub
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=SEU-USUARIO-GITHUB&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=pedroheryque&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
 </p>
