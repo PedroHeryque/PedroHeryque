@@ -33,8 +33,6 @@ Sou estudante de Ciência da Computação e estou me especializando em desenvolv
 
 ## 📊 Estatísticas do GitHub
 
-## 📊 Estatísticas do GitHub
-
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=pedroheryque&theme=dracula&hide_border=true" alt="GitHub Streak" />
 </p>
