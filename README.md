@@ -34,6 +34,6 @@ Sou estudante de Ciência da Computação e estou me especializando em desenvolv
 ## 📊 Estatísticas do GitHub
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=pedroheryque&show_icons=true&theme=dracula&include_all_commits=true" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=pedroheryque&layout=compact&theme=dracula" alt="Top Langs" />
+  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=pedroheryque&show_icons=true&theme=dracula&include_all_commits=true" alt="GitHub Stats" />
+  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=pedroheryque&layout=compact&theme=dracula" alt="Top Langs" />
 </p>
